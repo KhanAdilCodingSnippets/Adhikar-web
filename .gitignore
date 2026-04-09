@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment Variables (CRITICAL)
+.env
+
+# Database & Data
+chroma_db/
+data/
+*.csv
+
+# Uploads
+*.pdf
